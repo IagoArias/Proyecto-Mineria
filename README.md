@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Data Mining - Individual Project
 
 This UC3M data mining project consists of two notebooks:
@@ -13,3 +14,6 @@ Exported reports are available as PDFs in the `Regresion/` and `Clasificacion/` 
 - `Clasificacion/Philipine drugs.ipynb`: image preprocessing, CNNs, ResNet18, and classification evaluation.
 - `Regresion/houses_Madrid.csv`: Madrid housing dataset.
 - `Clasificacion/Data Combined/`: images organized by medicine category.
+=======
+# Proyecto-Mineria
+>>>>>>> 33bc91e688a7a6405dcc8005d755ae47d1a4c04f
