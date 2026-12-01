@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Data Mining - Individual Project
 
 This UC3M data mining project consists of two notebooks:
